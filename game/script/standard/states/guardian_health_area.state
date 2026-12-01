@@ -1,6 +1,6 @@
 stateSet icon "/models/beast/units/treant/guardian_health.tga"
 stateSet neverDisplayTime 1
-stateSet slot 10
+stateSet slot 7
 stateSet priority 0
 stateSet damageAdd 0.000000
 stateSet damageMult 1.000000

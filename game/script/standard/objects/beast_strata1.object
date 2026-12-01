@@ -77,7 +77,7 @@ objSet hitWorld "die"
 objSet damage 40
 objSet radius 0.000000 0.000000
 objSet unitpierce 1.000000
-objSet bldpierce 0.750000
+objSet bldpierce 0.800000
 objSet siegepierce 1.000000
 objSet repeat 0
 objSet continuous 0

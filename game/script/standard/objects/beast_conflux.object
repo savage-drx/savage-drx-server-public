@@ -7,10 +7,8 @@ objSet canEnter 1
 objSet isCart 0
 objSet dropoff 0
 objSet allowSiege 0
-objSet safeRadius 0
 objSet spawnFrom 1
-objSet spawnArc 360
-objSet isSiegeWeapon 0
+objSet isSiegeWeapon 0                                	
 objSet isWorker 2
 objSet isVehicle 0
 objSet canEject 0

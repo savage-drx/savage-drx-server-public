@@ -1,6 +1,6 @@
 stateSet icon "/models/human/weapons/ranged/icons/regenerate_3.tga"
 stateSet neverDisplayTime 0
-stateSet slot 11
+stateSet slot 6
 stateSet priority 3
 stateSet damageAdd 0.000000
 stateSet damageMult 1.000000

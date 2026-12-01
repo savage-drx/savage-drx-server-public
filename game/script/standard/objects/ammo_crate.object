@@ -123,7 +123,7 @@ objSet spawnFrom 0
 objSet expMult 1.000000
 objSet thornDamage 0
 objSet alwaysWaypoint 0
-objSet giveAmmo 2
+objSet giveAmmo .67
 objSet giveMana 0
 objSet maxHold 3
 objSet delayEffect ""

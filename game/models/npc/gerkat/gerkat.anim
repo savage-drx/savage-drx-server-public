@@ -6,8 +6,7 @@
 
 
 
-makeanim idle gerkat.clip 114 24 30 1
- 
+makeanim idle gerkat.clip 114 24 30 1 
 
 
 // Melee Combat
@@ -79,37 +78,22 @@ makeanim jump_mid_right gerkat.clip 78 11 30  1
 makeanim jump_mid_fwd gerkat.clip 78 11 30   1 
 makeanim jump_mid_back gerkat.clip 78 11 30   1 
 	
-makeanim jump_end_left gerkat.clip
+makeanim jump_end_left gerkat.clip 114 24 30  1
+makeanim jump_end_right gerkat.clip 114 24 30  1 
+makeanim jump_end_fwd gerkat.clip 114 24 30  1
+makeanim jump_end_back gerkat.clip 114 24 30  1 
 
- 114 24 30  1 
-makeanim jump_end_right gerkat.clip
-
- 114 24 30  1 
-makeanim jump_end_fwd gerkat.clip
-
- 114 24 30  1 
-makeanim jump_end_back gerkat.clip
-
- 114 24 30  1 
-
-makeanim jump_up_start gerkat.clip 67 11 30 
- 1 
+makeanim jump_up_start gerkat.clip 67 11 30 1
 makeanim jump_up_mid gerkat.clip 78 11 30 1 
-makeanim jump_up_end gerkat.clip
-
- 114 24 30  1 
+makeanim jump_up_end gerkat.clip 114 24 30  1 
 
 makeanim jump_land gerkat.clip 114 24 30 1 
 
 
-makeanim weapon_idle_1 gerkat.clip 114 24 30 1
- 
-makeanim weapon_idle_2 gerkat.clip 114 24 30 1
- 
-makeanim weapon_idle_3 gerkat.clip 114 24 30 1
- 
-makeanim weapon_idle_4 gerkat.clip 114 24 30 1
- 
+makeanim weapon_idle_1 gerkat.clip 114 24 30 1 
+makeanim weapon_idle_2 gerkat.clip 114 24 30 1 
+makeanim weapon_idle_3 gerkat.clip 114 24 30 1 
+makeanim weapon_idle_4 gerkat.clip 114 24 30 1 
 
 makeanim weapon_fire_1 gerkat.clip 67 32 30 1
 

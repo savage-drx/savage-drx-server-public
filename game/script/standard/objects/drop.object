@@ -125,7 +125,7 @@ objSet thornDamage 0
 objSet alwaysWaypoint 0
 objSet giveAmmo 0
 objSet giveMana 0
-objSet giveStamina 0
+objSet giveStamina 33
 objSet maxHold 3
 objSet delayEffect ""
 objSet delayPeriod 500

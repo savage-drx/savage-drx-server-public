@@ -116,5 +116,3 @@ objSet wpOverheatSound ""
 objSet wpFiringSound ""
 objSet itemSleepSound ""
 objSet itemActiveSound ""
-
-objSet generateAmount entropy 3

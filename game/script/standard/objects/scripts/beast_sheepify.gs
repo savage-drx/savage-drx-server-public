@@ -12,11 +12,11 @@
 !exec target client "invswitch 0"
 !playeffect target sheepify_burst nearby
 !playeffect target sheepify_fumes nearby
-!givestate target sheepify 8000
+!givestate target sheepify 10000
 !attach target
 
 @attach
-!setstate self idle 8000 activate
+!setstate self idle 10000 activate
 
 @activate
 !exec owner "cvarcopy #gs_object_id#_sheep_old_unit sheep_old_unit" 

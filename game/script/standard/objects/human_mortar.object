@@ -53,7 +53,7 @@ objSet overheatTime 0
 objSet refreshTime 960
 objSet fireDelay 0
 objSet backfireTime 500
-objSet ammoMax 10
+objSet ammoMax 10 
 objSet ammoStart 10
 objSet ammoGroup 2
 objSet ammoCost 75
@@ -74,7 +74,6 @@ objSet startFuseAtCharge 0
 objSet hitBuilding "die"
 objSet hitUnit "die"
 objSet hitWorld "bounce"
-objSet hitBlock "bounce"
 objSet damage 200
 objSet radius 100.000000 100.000000
 objSet unitpierce 0.750000

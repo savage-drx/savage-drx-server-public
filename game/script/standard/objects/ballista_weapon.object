@@ -37,8 +37,8 @@ objSet basePointValue 0
 objSet alwaysAvailable 1
 objSet techType "NULL"
 objSet ammoName "ammo"
+objSet velocity 2000.000000 2000.000000
 objSet vertVelocity 0.000000 0.000000
-
 objSet count 1 1
 objSet accuracy 1.000000
 objSet chargeFlags -velocity -damage -range -accuracy -fusetime -blastradius -blastdamage -count -inverse 
@@ -60,8 +60,10 @@ objSet twangTime 0.200000
 objSet twangPingPong 1
 objSet minVelocity 0.000000
 objSet maxVelocity 0.000000
+objSet gravity 1.000000
 objSet bounce 0.000000
 objSet accelerate 0.000000
+objSet fuseTime 1000 1000
 objSet muzzleRightOffset 2.500000
 objSet muzzleFwdOffset 3.000000
 objSet muzzleUpOffset -3.000000
@@ -70,17 +72,12 @@ objSet startFuseAtCharge 0
 objSet hitBuilding "die"
 objSet hitUnit "die"
 objSet hitWorld "die"
-
-objSet velocity 1500.000000 1500.000000
-objSet fuseTime 1400 1400
-objSet gravity 0.30000
-
 objSet damage 1500
 objSet radius 0.000000 0.000000
+//objSet unitpierce 0.383000 //no 1h1k lvl^6
 objSet unitpierce 0.440000
 objSet bldpierce 1.000000
 objSet siegepierce 0.400000
-
 objSet repeat 1
 objSet continuous 0
 objSet continuousBeamShader ""

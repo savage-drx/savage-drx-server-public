@@ -1,7 +1,7 @@
 objSet objclass "building"
 objSet description "Infirmary"
 objSet race "race0"
-objSet model "/models/props/tombstone_props/western/infirmary.model"
+objSet model "/models/props/tombstone_props/western/Infirmary.model"
 objSet skin "default"
 objSet tooltip "The mercenaries' horses stay here, ready to go at any time."
 objSet proximityMessage ""

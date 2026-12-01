@@ -53,8 +53,8 @@ objSet overheatTime 0
 objSet refreshTime 1420
 objSet fireDelay 0
 objSet backfireTime 500
-objSet ammoMax 11
-objSet ammoStart 11
+objSet ammoMax 10
+objSet ammoStart 10
 objSet ammoGroup 2
 objSet ammoCost 340
 objSet twangAmount 1.300000
@@ -65,7 +65,7 @@ objSet maxVelocity 0.000000
 objSet gravity 0.100000
 objSet bounce 0.000000
 objSet accelerate 0.000000
-objSet fuseTime 1750 1750
+objSet fuseTime 3500 3500
 objSet muzzleRightOffset 2.500000
 objSet muzzleFwdOffset 3.000000
 objSet muzzleUpOffset -3.000000

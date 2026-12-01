@@ -3,6 +3,8 @@
 !exec self "set _range 70"
 !exec self "set _duration 11000"
 
+!clearstateradius self #_range# 2
+!clearstateradius self #_range# 4
 !givestateradius self #_range# human_potion #_duration#
 
 !count self #_range# ally unit player
@@ -27,6 +29,3 @@
 @then4
 !givestateradius self #_range# human_potion_3 #_duration#
 
-!clearstateradius self #_range# 2
-!clearstateradius self #_range# 4
-!givestateradius self #_range# human_potion #_duration#

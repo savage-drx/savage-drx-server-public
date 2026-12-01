@@ -1,5 +1,5 @@
 beginObjdef blocker oak_tree
-  obj_editorCategory General_Trees
+  obj_editorCategory XR_Nature
   obj_model oak_tree.model
   obj_skin default
   obj_editorScaleRangeLo 0.700000

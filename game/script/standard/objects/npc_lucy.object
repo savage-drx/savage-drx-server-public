@@ -232,7 +232,7 @@ objSet stampedeVelocity 0 0
 objSet stampedeDamage 0 0
 objSet stampedeSpeedBoost 0.000000 0.000000
 objSet stampedeSpeedIncrease 0.000000 0.000000
-objSet stampedeSlowdownDistance 0 1000
+objSet stampedeSlowdownDistance 0 183856589
 objSet killedPlayerMessage ""
 objSet fullHealth 999
 objSet forceInventory0 ""

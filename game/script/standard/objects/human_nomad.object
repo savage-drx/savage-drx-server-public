@@ -69,7 +69,7 @@ objSet ejectUnit ""
 objSet maxRiders 10
 objSet blockPower 0.750000
 objSet blockArc 180.000000
-objSet speed 1.875000
+objSet speed 1.750000
 objSet jumpHeight 6.000000
 objSet stepHeight 15.000000
 objSet airControl 6.000000
@@ -129,8 +129,8 @@ objSet maxMana 0
 objSet manaRegenRate 1000
 objSet manaRegenAmount 0
 objSet canSprint 1
-objSet maxStamina 7500
-objSet staminaRegenRate 2.000000
+objSet maxStamina 5000
+objSet staminaRegenRate 1.000000
 objSet mass 180.000000
 objSet maxWeapPoints 1
 objSet revivable 1
@@ -415,3 +415,4 @@ atkSet horzKick 0.000000
 atkSet vertKick 0.000000
 atkSet speed 1.000000
 atkSet restTime 0 0
+

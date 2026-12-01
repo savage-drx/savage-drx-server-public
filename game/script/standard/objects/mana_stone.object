@@ -124,7 +124,7 @@ objSet expMult 1.000000
 objSet thornDamage 0
 objSet alwaysWaypoint 0
 objSet giveAmmo 0
-objSet giveMana 0.2
+objSet giveMana 0.1
 objSet maxHold 3
 objSet delayEffect ""
 objSet delayPeriod 500

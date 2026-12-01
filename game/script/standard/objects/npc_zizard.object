@@ -145,7 +145,7 @@ objSet aggressionInterval 500.000000 1000.000000
 objSet packRange 0.000000
 objSet packSize 0 0
 objSet fullHealth 125
-objSet forceInventory0 "npc_melee"
+objSet forceInventory0 ""
 objSet forceInventory1 ""
 objSet forceInventory2 ""
 objSet forceInventory3 ""

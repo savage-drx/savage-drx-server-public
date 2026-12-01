@@ -70,7 +70,7 @@ objSet dropoff 0
 objSet commandCenter 0
 objSet spawnFrom 0
 objSet canEnter 0
-objSet scanRange 700.000000
+objSet scanRange 360.000000
 objSet healthStage1 75
 objSet healthStage2 50
 objSet healthStage3 25
@@ -121,4 +121,4 @@ objSet itemSleepSound ""
 objSet itemActiveSound ""
  // UTTAR
 objSet forcedRadiusState "spire_healstructures"
-objSet forcedScanRange 700.000000
+objSet forcedScanRange 360.000000

@@ -4,9 +4,8 @@ objSet race "human"
 objSet drawTeamIcon 1
 objSet techType "magnetic"
 objSet canBeRepaired 1
-objSet safeRadius 30000
 objSet spawnFrom 1
-objSet spawnArc 110
+objSet safeRadius 30000
 objSet canEnter 1
 objSet dropoff 1
 objSet rejectState "magtowershield"
@@ -39,8 +38,8 @@ objSet basePointValue 0
 objSet alwaysAvailable 0
 objSet accuracy 1.000000
 objSet refreshTime 500
-objSet armor 0.0
-objSet energyArmor 0.0
+objSet armor 0.4
+objSet energyArmor 0.4
 objSet cost NULL 0
 objSet cost stone 600
 objSet cost gold 1000
@@ -73,7 +72,7 @@ objSet store fire 0
 objSet store strata 0
 objSet store entropy 0
 objSet commandCenter 0
-objSet scanRange 400.000000
+objSet scanRange 150.000000
 objSet healthStage1 75
 objSet healthStage2 50
 objSet healthStage3 25

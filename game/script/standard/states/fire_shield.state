@@ -26,8 +26,8 @@ stateSet markEnemies 0
 stateSet lockdownTech 0
 stateSet splashProtect 0
 stateSet isVulnerable 1
-stateSet radiusDamage 19
-stateSet radiusDamageFreq 118
+stateSet radiusDamage 20
+stateSet radiusDamageFreq 100
 stateSet radius 80.000000
 stateSet radiusTargets +enemy -ally +neutral +unit +building -item -world -team -same_type 
 stateSet radiusState "state0"

@@ -8,9 +8,7 @@ objSet isShopID 1
 objSet canEnter 1
 objSet isCart 0
 objSet dropoff 0
-objSet safeRadius 0
 objSet spawnFrom 1
-objSet spawnArc 360
 objSet isSiegeWeapon 0
 objSet isWorker 2
 objSet isVehicle 1
@@ -54,7 +52,7 @@ objSet bldpierce 1.000000
 objSet siegepierce 1.000000
 objSet cost NULL 0
 objSet cost stone 250
-objSet cost gold 25000
+objSet cost gold 10000
 objSet cost electric 0
 objSet cost magnetic 0
 objSet cost chemical 0

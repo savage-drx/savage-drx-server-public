@@ -1,0 +1,73 @@
+////////////////////////////////////////////////////////////////////
+//                  TEMPLATE FILE - DO NOT EDIT                   //
+// THIS WILL BE USED TO SHOW YOU HOW TO ENABLE NEW FEATURES IN XR //
+////////////////////////////////////////////////////////////////////
+
+// -- INSTRUCTIONS --
+// This file is used to lookup setting needed for modded maps
+// and resets server settings when changing to standards maps
+
+// Reset map prefix counter
+set map_prefix_last 0
+
+////////////////////////////
+//	Master Configs Table
+// This Section allows a server administator to enable savage-conversions like the Extreme mod.
+// Only 1 conversion may be used at a time. If multiple conversions-configuration files are executed
+// only the last configuration will be taken into account.
+
+// Standard SEP/SFE/XR Configuration
+exec /mods/master/default.cfg
+
+// Evolution Mod Configuration (not compatible with map prefixes)
+//exec /mods/master/evolution.cfg
+//goto done
+
+// Extreme Mod Configuration (not compatible with map prefixes)
+//exec /mods/master/extreme.cfg
+//goto done
+
+// Ex2 Mod Configuration (not compatible with map prefixes)
+//exec /mods/master/ex2.cfg
+//goto done
+
+
+////////////////////////
+//	Prefix based mods 
+// This section enables prefix based moodifications (ex: maps with name starting with duel_)
+// Each prefix modification is added by executing its CFG files in the mods/prefix/ directory
+
+// SEP/SFE Mods
+exec /mods/prefix/ctf.cfg
+exec /mods/prefix/frenzy.cfg
+exec /mods/prefix/duel.cfg
+exec /mods/prefix/dc.cfg
+exec /mods/prefix/dcm.cfg
+exec /mods/prefix/ts_ctf.cfg
+exec /mods/prefix/ts_frenzy.cfg
+exec /mods/prefix/ts_duel.cfg
+exec /mods/prefix/ts_dc.cfg
+exec /mods/prefix/ts_dcm.cfg
+exec /mods/prefix/ts.cfg
+
+// XR Mods
+exec /mods/prefix/xr_ctf.cfg
+exec /mods/prefix/xr_frenzy.cfg
+exec /mods/prefix/xr_duel.cfg
+exec /mods/prefix/xr_dc.cfg
+exec /mods/prefix/xr_dcm.cfg
+exec /mods/prefix/xr.cfg
+
+// Other
+exec /mods/prefix/dm.cfg
+exec /mods/prefix/dota.cfg
+exec /mods/prefix/footy.cfg
+exec /mods/prefix/race.cfg
+exec /mods/prefix/tag.cfg
+exec /mods/prefix/samurai.cfg
+exec /mods/prefix/savagecraft.cfg
+exec /mods/prefix/tombstone.cfg
+exec /mods/prefix/versus.cfg
+exec /mods/prefix/savageheroes.cfg
+
+@done

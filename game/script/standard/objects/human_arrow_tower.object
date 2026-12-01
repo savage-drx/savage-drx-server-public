@@ -119,4 +119,4 @@ objSet itemSleepSound ""
 objSet itemActiveSound ""
 // UTTAR
 objSet forcedRadiusState "magtowershield"
-objSet forcedScanRange 650.000000
+objSet forcedScanRange 300.000000

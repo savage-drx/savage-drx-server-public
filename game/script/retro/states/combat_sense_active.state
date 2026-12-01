@@ -1,0 +1,7 @@
+stateSet icon ""
+stateSet slot 31
+stateSet priority 0
+stateSet model1 "/models/beast/squads/squad"
+stateSet skin1 ""
+stateSet bone1 "Bip01 R UpperArm"
+stateSet modelsize1 1.000000

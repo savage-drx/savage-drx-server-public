@@ -6,7 +6,7 @@ stateSet damageMult 1.000000
 stateSet armorAdd 0.000000
 stateSet armorMult 1.000000
 stateSet speedAdd 0.000000
-stateSet speedMult 2.000000
+stateSet speedMult 1.500000
 stateSet jumpAdd 0.000000
 stateSet jumpMult 1.000000
 stateSet attackSpeedAdd 0.000000

@@ -198,3 +198,33 @@ animevent dodge_start_left 0 "sound /sound/general/beast_pounce.wav"
 animevent dodge_start_right 0 "sound /sound/general/beast_pounce.wav"
 animevent dodge_start_fwd 0 "sound /sound/general/beast_pounce.wav"
 animevent dodge_start_back 0 "sound /sound/general/beast_pounce.wav"
+
+animevent melee_1 15 "sound /sound/beast/units/predator/attack_1.wav"
+animevent melee_2 5 "sound /sound/beast/units/predator/attack_2.wav"
+animevent melee_3 5 "sound /sound/beast/units/predator/attack_3.wav"
+animevent melee_1 13 "randsound 3 /sound/beast/units/predator/attack_grunt"
+
+// XR Addition: Mining and Construction
+makeanim construct_1 clip/melee_1.clip 0 0 40
+makeanim construct_2 clip/melee_2.clip 0 0 40
+makeanim construct_3 clip/melee_3.clip 0 0 40
+animevent construct_1 15 "sound /sound/beast/units/predator/attack_1.wav"
+animevent construct_2 5 "sound /sound/beast/units/predator/attack_2.wav" 
+animevent construct_3 5 "sound /sound/beast/units/predator/attack_3.wav"
+animevent construct_1 13 "randsound 4 /sound/beast/units/predator/attack_grunt"
+
+makeanim repair_1 clip/melee_1.clip 0 0 40
+makeanim repair_2 clip/melee_2.clip 0 0 40
+makeanim repair_3 clip/melee_3.clip 0 0 40
+animevent repair_1 15 "sound /sound/beast/units/predator/attack_1.wav"
+animevent repair_2 5 "sound /sound/beast/units/predator/attack_2.wav" 
+animevent repair_3 5 "sound /sound/beast/units/predator/attack_3.wav"
+animevent repair_1 13 "randsound 4 /sound/beast/units/predator/attack_grunt"
+
+makeanim mine_1 clip/melee_1.clip 0 0 40
+makeanim mine_2 clip/melee_2.clip 0 0 40
+makeanim mine_3 clip/melee_3.clip 0 0 40
+animevent mine_1 15 "sound /sound/beast/units/predator/attack_1.wav"
+animevent mine_2 5 "sound /sound/beast/units/predator/attack_2.wav" 
+animevent mine_3 5 "sound /sound/beast/units/predator/attack_3.wav"
+animevent mine_1 13 "randsound 4 /sound/beast/units/predator/attack_grunt"

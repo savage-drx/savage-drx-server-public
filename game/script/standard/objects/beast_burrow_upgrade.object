@@ -3,9 +3,8 @@ objSet description "Enchanted Burrow"
 objSet race "beast"                                                                                                       
 objSet drawTeamIcon 1
 objSet canBeRepaired 1
-objSet safeRadius 30000
 objSet spawnFrom 1
-objSet spawnArc 110
+objSet safeRadius 30000
 objSet canEnter 1
 objSet dropoff 1
 objSet ForceBldWaypoint 1

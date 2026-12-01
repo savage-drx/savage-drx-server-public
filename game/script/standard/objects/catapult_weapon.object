@@ -64,7 +64,7 @@ objSet maxVelocity 0.000000
 objSet gravity 1.000000
 objSet bounce 0.000000
 objSet accelerate 0.000000
-objSet fuseTime 3500 3500
+objSet fuseTime 10000 10000
 objSet muzzleRightOffset 2.500000
 objSet muzzleFwdOffset 3.000000
 objSet muzzleUpOffset -3.000000

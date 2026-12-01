@@ -150,3 +150,37 @@ animevent wounded_left 1 "randsound 3 /sound/human/units/legionnaire/grunt"
 animevent wounded_right 1 "randsound 3 /sound/human/units/legionnaire/grunt"
 animevent wounded_fwd 1 "randsound 3 /sound/human/units/legionnaire/grunt"
 animevent wounded_back 1 "randsound 3 /sound/human/units/legionnaire/grunt"
+
+// XR Addition: Mining and Construction
+makeanim construct_1 clip/melee_1.clip
+makeanim construct_2 clip/melee_2.clip
+makeanim construct_3 clip/melee_3.clip
+animevent construct_1 8 "sound /sound/human/units/legionnaire/attack_1.wav"
+animevent construct_2 3 "sound /sound/human/units/legionnaire/attack_2.wav"
+animevent construct_3 4 "sound /sound/human/units/legionnaire/attack_3.wav"
+animevent construct_1 9 "randsound 3 /sound/human/units/legionnaire/attack_grunt"
+//animevent construct_1 7 "effect repair"
+//animevent construct_2 7 "effect repair"
+//animevent construct_3 7 "effect repair"
+
+makeanim repair_1 clip/melee_1.clip
+makeanim repair_2 clip/melee_2.clip
+makeanim repair_3 clip/melee_3.clip
+animevent repair_1 8 "sound /sound/human/units/legionnaire/attack_1.wav"
+animevent repair_2 3 "sound /sound/human/units/legionnaire/attack_2.wav"
+animevent repair_3 4 "sound /sound/human/units/legionnaire/attack_3.wav"
+animevent repair_1 9 "randsound 3 /sound/human/units/legionnaire/attack_grunt"
+//animevent repair_1 7 "effect repair"
+//animevent repair_2 7 "effect repair"
+//animevent repair_3 7 "effect repair"
+
+makeanim mine_1 clip/melee_1.clip
+makeanim mine_2 clip/melee_2.clip
+makeanim mine_3 clip/melee_3.clip
+animevent mine_1 8 "sound /sound/human/units/legionnaire/attack_1.wav"
+animevent mine_2 3 "sound /sound/human/units/legionnaire/attack_2.wav"
+animevent mine_3 4 "sound /sound/human/units/legionnaire/attack_3.wav"
+animevent mine_1 9 "randsound 3 /sound/human/units/legionnaire/attack_grunt"
+//animevent mine_1 7 "effect mineresources"
+//animevent mine_2 7 "effect mineresources"
+//animevent mine_3 7 "effect mineresources"

@@ -72,10 +72,10 @@ objSet startFuseAtCharge 0
 objSet hitBuilding "die"
 objSet hitUnit "die"
 objSet hitWorld "die"
-objSet damage 0
-objSet radius 0
+objSet damage 500
+objSet radius 150.000000 150.000000
 objSet unitpierce 0.500000
-objSet bldpierce 0.500000
+objSet bldpierce 1.000000
 objSet siegepierce 1.000000
 objSet repeat 1
 objSet continuous 0

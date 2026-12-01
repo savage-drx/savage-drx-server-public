@@ -1,4 +1,3 @@
-/////////
 //human
 //
 
@@ -24,6 +23,7 @@ objload human_electric_tower
 
 objload human_siege
 
+
 //towerweapons
 objload arrow_tower_weapon
 objload elec_tower_weapon
@@ -45,10 +45,6 @@ objload human_landmine
 
 //units
 objload human_worker
-objload human_transport
-objload human_ejectvehicle
-objload human_drop_health
-objload human_drop_ammo
 
 objload human_nomad
 objload human_savage
@@ -61,7 +57,7 @@ objload human_catapult
 //seige weapons
 objload catapult_weapon
 objload ballista_weapon
-objload human_ballista_deploy
+
 
 //commander powers
 objload human_adrenaline
@@ -94,7 +90,6 @@ objload human_savage_melee
 objload human_legionnaire_melee
 objload human_medic_melee
 
-/////////
 //beast
 //
 
@@ -127,19 +122,16 @@ objload beast_charmshrine
 objload beast_mana_stone
 objload beast_tracking_sense
 objload beast_protect
-objload beast_fire_trap
+objload beast_immolate
 
 objload beast_stamina_boost
 objload beast_snare
 objload beast_camouflage
-objload beast_immolate
+objload beast_fire_trap
+
 
 //units
 objload beast_worker
-objload beast_guardian
-objload beast_guardian_mana
-objload beast_guardian_health
-objload beast_guardian_stamina
 
 objload beast_scavenger
 objload beast_stalker
@@ -161,7 +153,6 @@ objload beast_recharge
 objload beast_poison
 objload beast_entropy1
 objload beast_entropy1b
-objload beast_entropy1split
 objload beast_strata1
 objload beast_fire1
 
@@ -175,6 +166,7 @@ objload beast_entropy3
 objload beast_strata3
 objload beast_fire3
 
+objload beast_summoner_weapon
 objload beast_heal
 objload beast_shield
 objload beast_revive
@@ -183,8 +175,6 @@ objload beast_scavenger_melee
 objload beast_stalker_melee
 objload beast_predator_melee
 objload beast_medic_melee
-objload beast_summoner_melee
-objload beast_summoner_weapon
 objload beast_behemoth_melee
 
 //non-race-specific

@@ -64,9 +64,8 @@ objSet store strata 0
 objSet store entropy 0
 objSet dropoff 0
 objSet commandCenter 0
-objSet safeRadius 7000
 objSet spawnFrom 1
-objSet spawnArc 360
+objSet safeRadius 7000
 objSet canEnter 0
 objSet scanRange 0.000000
 objSet healthStage1 25

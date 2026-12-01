@@ -9,7 +9,7 @@ objSet alwaysAvailable 0
 objset officerOnly 1
 objSet isHealer 1
 objSet researchTime 90000
-objSet playerCost 7000
+objSet playerCost 10000
 objSet maxPopulation 0
 objSet maxDeployment 1
 objSet targetFlags -enemy +player +ally -neutral +unit -building -item -world -team -same_type 
@@ -139,7 +139,7 @@ objSet maxStamina 5000
 objSet staminaRegenRate 2.000000
 objSet mass 150.000000
 objSet maxWeapPoints 1
-objSet revivable 0
+objSet revivable 1
 objSet attackMeleeChance 0.000000
 objSet attackMissileChance 0.000000
 objSet attackPoundChance 0.000000

@@ -1,4 +1,4 @@
-stateSet icon "/models/human/weapons/ranged/icons/barbequed.tga"
+stateSet icon "stateSet icon "/models/human/weapons/ranged/icons/barbequed.tga" 
 stateSet slot 4
 stateSet priority 0
 stateSet damageAdd 0.000000

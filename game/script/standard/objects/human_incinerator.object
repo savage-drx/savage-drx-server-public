@@ -1,7 +1,6 @@
 objSet objclass "weapon"
 objSet description "Incinerator"
 objSet race "human"
-//shopIdOnly: 0 loadout-only; >0 specific shop-only; -1 all shops-only; -2 loadout and shops
 objSet shopIdOnly -2
 objSet drawTeamIcon 1
 objSet model "/models/human/weapons/ranged/incinerator_third.model"
@@ -43,7 +42,7 @@ objSet ammoName "Fuel"
 objSet velocity 600.000000 600.000000
 objSet vertVelocity 0.000000 0.000000
 objSet count 2 2
-objSet accuracy 1.000000
+objSet accuracy 0.900000
 objSet chargeFlags -velocity -damage -range -accuracy -fusetime -blastradius -blastdamage -count -inverse 
 objSet heatFlags -velocity -damage -range -accuracy -fusetime -blastradius -blastdamage -count -inverse 
 objSet chargeTime 0
@@ -51,6 +50,7 @@ objSet spinupTime 0
 objSet spindownTime 0
 objSet cooldownTime 0
 objSet overheatTime 0
+objSet refreshTime 64
 objSet fireDelay 0
 objSet backfireTime 500
 objSet ammoMax 180
@@ -74,9 +74,8 @@ objSet startFuseAtCharge 0
 objSet hitBuilding "die"
 objSet hitUnit "die"
 objSet hitWorld "die"
-objSet refreshTime 80
-objSet damage 5
-objSet radius 0.000000 0.000000
+objSet damage 6
+objSet radius 20.000000 20.000000
 objSet unitpierce 1.000000
 objSet bldpierce 5.00000
 objSet siegepierce 2.000000

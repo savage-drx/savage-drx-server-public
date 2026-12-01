@@ -145,8 +145,9 @@ objSet aggressionInterval 500.000000 1000.000000
 objSet packRange 70.000000
 objSet packSize 0 3
 objSet fullHealth 10000
-objSet forceInventory0 "npc_melee"
-objSet forceInventory1 "npc_boulder"
+//objSet forceInventory0 "npc_boulder"
+objSet forceInventory0 ""
+objSet forceInventory1 ""
 objSet forceInventory2 ""
 objSet forceInventory3 ""
 objSet forceInventory4 ""

@@ -159,25 +159,40 @@ makeanim construct_1 clip/construct_1.clip
 makeanim construct_2 clip/construct_2.clip
 makeanim construct_3 clip/construct_1.clip
 makeanim construct_4 clip/construct_2.clip
-animevent construct_1 10 "effect repair"
-animevent construct_2 10 "effect repair"
-animevent construct_3 10 "effect repair"
-animevent construct_4 10 "effect repair"
+animevent construct_1 0 "sound /sound/human/units/savage/attack_1.wav"
+animevent construct_2 0 "sound /sound/human/units/savage/attack_2.wav"
+animevent construct_3 0 "sound /sound/human/units/savage/attack_3.wav"
+animevent construct_4 0 "sound /sound/human/units/savage/attack_4.wav"
+animevent construct_1 1 "randsound 4 /sound/human/units/savage/attack_grunt"
+//animevent construct_1 10 "effect repair"
+//animevent construct_2 10 "effect repair"
+//animevent construct_3 10 "effect repair"
+//animevent construct_4 10 "effect repair"
 
 makeanim repair_1 clip/construct_1.clip
 makeanim repair_2 clip/construct_2.clip
 makeanim repair_3 clip/construct_1.clip
 makeanim repair_4 clip/construct_2.clip
-animevent repair_1 10 "effect repair"
-animevent repair_2 10 "effect repair"
-animevent repair_3 10 "effect repair"
-animevent repair_4 10 "effect repair"
+animevent repair_1 0 "sound /sound/human/units/savage/attack_1.wav"
+animevent repair_2 0 "sound /sound/human/units/savage/attack_2.wav"
+animevent repair_3 0 "sound /sound/human/units/savage/attack_3.wav"
+animevent repair_4 0 "sound /sound/human/units/savage/attack_4.wav"
+animevent repair_1 1 "randsound 4 /sound/human/units/savage/attack_grunt"
+//animevent repair_1 10 "effect repair"
+//animevent repair_2 10 "effect repair"
+//animevent repair_3 10 "effect repair"
+//animevent repair_4 10 "effect repair"
 
 makeanim mine_1 clip/mine_1.clip
 makeanim mine_2 clip/mine_2.clip
 makeanim mine_3 clip/mine_1.clip
 makeanim mine_4 clip/mine_2.clip
-animevent mine_1 10 "effect mineresources"
-animevent mine_2 10 "effect mineresources"
-animevent mine_3 10 "effect mineresources"
-animevent mine_4 10 "effect mineresources"
+animevent mine_1 0 "sound /sound/human/units/savage/attack_1.wav"
+animevent mine_2 0 "sound /sound/human/units/savage/attack_2.wav"
+animevent mine_3 0 "sound /sound/human/units/savage/attack_3.wav"
+animevent mine_4 0 "sound /sound/human/units/savage/attack_4.wav"
+animevent mine_1 1 "randsound 4 /sound/human/units/savage/attack_grunt"
+//animevent mine_1 10 "effect mineresources"
+//animevent mine_2 10 "effect mineresources"
+//animevent mine_3 10 "effect mineresources"
+//animevent mine_4 10 "effect mineresources"

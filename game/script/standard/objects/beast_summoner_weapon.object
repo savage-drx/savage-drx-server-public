@@ -38,6 +38,7 @@ objSet alwaysAvailable 1
 objSet canBeSilenced 1
 objSet techType "NULL"
 objSet ammoName "ammo"
+objSet velocity 1110.000000 1110.000000
 objSet vertVelocity 0.000000 0.000000
 objSet count 1 1
 objSet accuracy 1.000000
@@ -60,9 +61,10 @@ objSet twangTime 0.500000
 objSet twangPingPong 1
 objSet minVelocity 0.000000
 objSet maxVelocity 0.000000
+objSet gravity 0.300000
 objSet bounce 0.500000
 objSet accelerate 0.000000
-
+objSet fuseTime 2000 2000
 objSet muzzleRightOffset 2.500000
 objSet muzzleFwdOffset 3.000000
 objSet muzzleUpOffset -3.000000
@@ -71,18 +73,12 @@ objSet startFuseAtCharge 0
 objSet hitBuilding "die"
 objSet hitUnit "die"
 objSet hitWorld "die"
-objSet radius 0.000000 0.000000
-
-objSet velocity 900.000000 900.000000
-objSet gravity 0.220000
-objSet fuseTime 2700 2700
-
 objSet damage 1200
-objSet unitpierce 0.55000
+objSet radius 0.000000 0.000000
+//objSet unitpierce 0.375000 //no 1h1k lvl^6
+objSet unitpierce 0.550000
 objSet bldpierce 1.050000
 objSet siegepierce 0.4800000
-
-
 objSet repeat 1
 objSet continuous 0
 objSet continuousBeamShader ""
@@ -121,14 +117,12 @@ objSet maxHold 1
 objSet canDodge 0
 objSet isVulnerable 0
 objSet isSelectable 1
-
 objSet spawnEffect ""
 objSet deathEffect "fx_shaman_explosion"
 objSet weaponFireEffect ""
 objSet bounceEffect ""
 objSet stopEffect ""
 objSet backfireEffect ""
-
 objSet projectileSound ""
 objSet constructionSound ""
 objSet idleSound ""

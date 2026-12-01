@@ -1,0 +1,106 @@
+# Savage DRX standard server: the settings of ONE server.
+#
+# Copy this file to server.conf, fill in the lines marked CHANGE_ME, then run:   sudo ./install.sh
+# For a second server on the same machine: a second file with another NAME and another PORT, then
+#   sudo ./install.sh --config second.conf
+# To change something later: edit the file and run install.sh again (with --restart if the server is running).
+#
+# Lines look like NAME=value. Text after # is a comment. Values must not contain the characters " ; $ # \
+
+# ---------------------------------------------------------------- required
+# A short name for this server on this machine (small letters, digits, dashes).
+NAME=main
+
+# The port: UDP for players, TCP for the admin console. Every server on a machine needs its own.
+PORT=11235
+
+# The IPv4 address (or host name) players connect to. It must be the address the public list shows,
+# because the "server restarts, reconnecting" notice names it.
+PUBLIC_ADDRESS=CHANGE_ME
+
+# The name in the server list. Colours work as in the game: ^y yellow, ^g green, ^900 red, ^w white ...
+SERVER_NAME=^yMy ^970Savage ^yServer
+
+# The password of the admin console. At least 12 characters, no spaces. Keep it private.
+ADMIN_PASSWORD=CHANGE_ME
+
+# ---------------------------------------------------------------- registration (public list, accounts, stats)
+# Register the server at https://savagedrx.com/user/servers and copy its ID and token here.
+# Without them the server still runs, but it is not in the public list, sends no results,
+# and cannot use RESTART_AFTER_MATCH.
+SERVER_ID=
+SERVER_TOKEN=
+
+# 1 = shown in the public server list, 0 = hidden. Empty = 1 when the server is registered.
+LISTED=
+
+# ---------------------------------------------------------------- game
+# Which rule set. "kingdom" = the Retro RTS rules and features of Community's Kingdom.
+MODE=kingdom
+
+# The map the server starts on (a file name from the maps folder, without .s2z).
+START_MAP=eden2
+
+MAX_PLAYERS=80
+
+# One line shown to players who join, and the link behind the Rules button (without http://). Both may stay empty.
+MOTD=
+RULES_URL=
+
+# 1 = after every match the server continues in a fresh process (players reconnect by themselves in a few seconds).
+#     This is how the Kingdom servers run. It needs a registered server.
+# 0 = one process for all matches.
+# Empty = 1 when the server is registered.
+RESTART_AFTER_MATCH=
+
+# ---------------------------------------------------------------- access (all optional)
+# A password every player needs to join. Empty = open server.
+JOIN_PASSWORD=
+VIP_PASSWORD=
+# Passwords for referee and god referee rights in the game.
+REFEREE_PASSWORD=
+GODREF_PASSWORD=
+# Account numbers that are always god referee (separated by spaces), and accounts shown with a gold name
+# (separated by commas).
+GODREF_ACCOUNTS=
+GOLD_NAME_ACCOUNTS=
+
+# ---------------------------------------------------------------- maps
+# official = on the first install, download all maps of the official maps repository (about 300 MB).
+# none     = do not download the collection (only START_MAP is fetched if it is missing).
+# A map the server does not have yet is downloaded from MAP_URL when it is loaded.
+MAPS=official
+MAP_URL=https://savagedrx.com/public/world
+
+# ---------------------------------------------------------------- Python scripts
+# off = no Python at all in the server: it runs natively only, the way the official Kingdom servers do.
+# on  = the server runs the Python scripts in this package's python/ folder: the script layer of the public DRX
+#       server (votes checked by the scripts, the custom votes, "!" chat commands, "/ref python", warm-up units,
+#       AFK check, Discord, and every trigger in python/triggers). A trigger you put into that folder runs by
+#       itself: no switch, no registration. It stays on through every later update of this server.
+#       README.md, "Python scripts", says what changes for players.
+PYTHON=off
+# Your own scripts instead of the package's: a folder laid out like python/ (sv_events.py, lib/, triggers/).
+# It is used where it is, so a script you change or add there is live from the next map on.
+PYTHON_SCRIPTS=
+# The switches of the scripts (Discord, AFK check, warm-up, bans, their referee accounts): copy
+# scripts.ini.example, edit the copy, and give its full path here. Empty = the defaults of that file.
+PYTHON_SETTINGS=
+
+# ---------------------------------------------------------------- performance (optional; leave empty if unsure)
+# By default nothing is fixed to a CPU. On a machine with spare cores you can give the game its own core:
+#   ENGINE_CPU  the core the game simulation runs on
+#   HELPER_CPU  the core for the helper programs (results, map download, server list)
+#   NET_CPU     the core for the network receive thread
+# ENGINE_CPU and HELPER_CPU go together. Numbers are as "lscpu -e" shows them.
+ENGINE_CPU=
+HELPER_CPU=
+NET_CPU=
+
+# ---------------------------------------------------------------- advanced (optional)
+# A file with your own "set name value" lines. It is read last, at start and at every map load.
+# Example: a file with the one line   set sv_requireValidAuth 1   removes every player whose login is not
+# confirmed, as the public server does (README.md, "Only logged-in players").
+EXTRA_CFG=
+# Only for a server bound to one address with net_forceIP: the address the restart program asks "are you up?".
+READY_ADDRESS=

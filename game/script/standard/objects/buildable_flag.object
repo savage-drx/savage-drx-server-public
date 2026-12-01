@@ -2,9 +2,8 @@ objSet objclass "building"
 objSet description "Terminus"
 objSet race "race0"
 objSet canBeRepaired 1
-objSet safeRadius 7000
 objSet spawnFrom 1
-objSet spawnArc 360
+objSet safeRadius 7000
 objSet canEnter 1
 objSet dropoff 1
 objSet onDeathTransform buildable_flag

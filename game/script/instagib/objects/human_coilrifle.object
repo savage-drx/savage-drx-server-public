@@ -100,7 +100,7 @@ objSet damageFlags -no_knockback -no_air -no_ground -no_block -self_none -self_h
 objSet useMana 0
 objSet manaCost 0
 objSet transferHealth 0.000000
-objSet staminaDrain 2.000000
+objSet staminaDrain 0.000000
 objSet speedPenalty 0.900000
 objSet fullHealth 0
 objSet weapon ""

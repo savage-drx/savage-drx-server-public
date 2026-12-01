@@ -53,8 +53,8 @@ objSet overheatTime 0
 objSet refreshTime 800
 objSet fireDelay 0
 objSet backfireTime 500
-objSet ammoMax 20
-objSet ammoStart 20
+objSet ammoMax 15
+objSet ammoStart 15
 objSet ammoGroup 2
 objSet ammoCost 0
 objSet twangAmount 2.000000

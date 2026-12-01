@@ -1,6 +1,6 @@
 beginObjdef blocker waterfallskinny
   obj_editorCategory General_Water
-  obj_model waterfallskinny.model
+  obj_model waterfallSkinny.model
   obj_skin default
   obj_editorScaleRangeLo 1.000000
   obj_editorScaleRangeHi 1.000000

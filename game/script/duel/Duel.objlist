@@ -44,19 +44,19 @@ objload human_landmine
 
 
 //units
-//objload human_worker
+objload human_worker
 
 objload human_nomad
 objload human_savage
 objload human_legionnaire
-//objload human_medic
-//objload human_ballista
-//objload human_catapult
+objload human_medic
+objload human_ballista
+objload human_catapult
 
 
 //seige weapons
-//objload catapult_weapon
-//objload ballista_weapon
+objload catapult_weapon
+objload ballista_weapon
 
 
 //commander powers
@@ -131,16 +131,16 @@ objload beast_fire_trap
 
 
 //units
-//objload beast_worker
+objload beast_worker
 
 objload beast_scavenger
 objload beast_stalker
 objload beast_predator
 
-//objload beast_medic
+objload beast_medic
 
-//objload beast_summoner
-//objload beast_behemoth
+objload beast_summoner
+objload beast_behemoth
 
 
 //commander powers
@@ -182,8 +182,8 @@ objload beast_behemoth_melee
 
 //mines
 //
-//objload gold_mine
-//objload redstone_mine
+objload gold_mine
+objload redstone_mine
 
 
 //npc

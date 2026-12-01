@@ -1,0 +1,36 @@
+{
+ "id": "5e5a232d8f28",
+ "source_repository": "savage-drx/savage-drx-core",
+ "source_commit": "ae4cd7c08c5c0a14910f55889e4c164382bc9a8f",
+ "build_date": "2026-12-01 12:00:00",
+ "bin": {
+  "silverback.bin": "d6609c047ce7df80d7fc381a2e61f51e6bccbc97b1b396994da10d71c179a5d4",
+  "game64.so": "24a29b685ef28ec665bf1ec2622593b40ff2e8ff2f8604182ef1a91b1964a6d2",
+  "retro-native-restart": "a44f35ae1286ed310908c70d97f9403cccd388a52bdcff82664178744010bec7",
+  "retro-native-map": "19dcb1bc90ef5d33b817c3d0ca2182edb13df3669ecc7f1e3281b3cec0eb3e7e",
+  "retro-native-results": "df7f88f499940794152738675f6d9d14c7bba2ce7e3f79366c93d90169e837cb",
+  "retro-native-heartbeat": "26a10dfa36f1e7c8e9c9c1b459f6484b35a76bd8134f65ab8e32a2b77a8e9c29",
+  "drx-python.so": "311e343cc8ef7e4f803f0d09d4db99eee936b8daaaf9c2d05174447c4d6d669a"
+ },
+ "libs": {
+  "libpython3.7m.so.1.0": "50e6bbbf35368ec4eba394cbef6828843473ef76b79e2e37d79fac12bad12288",
+  "libssl.so.1.1": "5ca16b9d9251a5d2c5d14db43ebbd81eab9799043a63a548aec75fb6b505c4f2",
+  "libcrypto.so.1.1": "bf99926de2ce739d3fdccc4a551d97d64aac6e968589aaad9dc4ac8d143b519a"
+ },
+ "presets": {
+  "presets/kingdom/autoexec.cfg": "d8cb350555d13b783b6cb02865489f4e3d7aa1488497f60b68c9b791aaa786c2",
+  "presets/kingdom/custom.cfg": "327d37f52b1d7ec6d6ff0320d437a705709f364f8864578eda24633ce880111e",
+  "presets/kingdom/default.cfg": "01b9e477c6255bb258e32fb4a6f1d0e4ba56d609adc26668938c3dcbad9a1c3d",
+  "presets/kingdom/filter.cfg": "32af6f2bc147ad54740e1055212aeb86b04a861c360aa14ad43badc900d923ed",
+  "presets/kingdom/map_rotation.cfg": "666878a9eb74a3c6499f1c3c3ecff0bdcf635a534d729cb46d7dad3f1f22e5c9",
+  "presets/kingdom/mapservers.cfg": "5d7fa68c71e4100c65acc5c4904bdb6a0c9bb96cee8c7233a079cb276d466957",
+  "presets/kingdom/server_combined_features.cfg": "47258e3ea70aa64fe406bf0c279cdc79e93a5f80980e4e2716e3ade124259f70",
+  "presets/kingdom/server_maps_lookup.cfg": "0296c344598dda09ed0481d232405e05590bcf807651a2a6e1a9874ddb04277f",
+  "presets/kingdom/server_vote_commander_policy.cfg": "36b64eeace1d625c50ef1da3b87632dbccbed5a8d8dd64830c1456ae1f1ca3fb",
+  "presets/kingdom/startup.cfg": "d7714c57e1918833eb921ce7dfba6e964afff3dc685ae96e57ac8bdc53980f0f",
+  "presets/kingdom/userDuel.cfg": "c12612e54e720e60c5bc62f8735a6d21648dde75f5c93b68f8cc4f2af883cee4",
+  "presets/kingdom/XR.cfg": "ee39e29d191d07a9db403ba96817408dc5f4ea0f359de8ee5da9f42afea3061e"
+ },
+ "game_files": 8877,
+ "game_digest": "2582a659891cb6433c9e8d3b73dee343ca13fe0ad071a9b95158d4fde0243610"
+}

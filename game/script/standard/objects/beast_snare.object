@@ -75,9 +75,8 @@ objSet muzzleFwdOffset 20.000000
 objSet muzzleUpOffset -6.000000
 objSet startFuseAtCharge 0
 objSet hitBuilding "bounce"
-objSet hitUnit "die"
+objSet hitUnit "bounce"
 objSet hitWorld "die"
-objSet hitBlock "bounce"
 objSet damage 0
 objSet radius 0.000000 0.000000
 objSet unitpierce 1.000000

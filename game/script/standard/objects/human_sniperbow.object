@@ -76,7 +76,7 @@ objSet hitUnit "die_noeffect"
 objSet hitWorld "die"
 objSet damage 269
 objSet radius 0.000000 0.000000
-objSet unitpierce 1.000000
+objSet unitpierce 0.900000
 objSet bldpierce 0.100000
 objSet siegepierce 0.650000
 objSet repeat 0
@@ -84,7 +84,7 @@ objSet continuous 0
 objSet continuousBeamShader ""
 objSet continuousBeamType 0
 objSet minfov 20.000000
-objSet focusPenalty 0.250000
+objSet focusPenalty 0.000000
 objSet focusDegraderate 0.500000
 objSet focusRecoverRate 0.500000
 objSet animGroup 3

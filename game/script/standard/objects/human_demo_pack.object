@@ -4,7 +4,6 @@ objSet race "human"
 objSet drawTeamIcon 0
 objSet model "/models/human/items/demopack_projectile.model"
 objSet fullHits 3
-//shopIdOnly: 0 loadout-only; >0 specific shop-only; -1 all shops-only; -2 loadout and shops
 objSet shopIdOnly -2
 objSet skin ""
 objSet shader ""
@@ -118,7 +117,7 @@ objSet bmin_y -2.000000
 objSet bmin_z -2.000000
 objSet bmax_x 2.000000
 objSet bmax_y 2.000000
-objSet bmax_z 33.000000
+objSet bmax_z 2.000000
 objSet fullHealth 150
 objSet weapon ""
 objSet spawnFrom 0

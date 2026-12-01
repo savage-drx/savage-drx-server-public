@@ -34,12 +34,11 @@ objSet aggressionInterval 500.000000 1000.000000
 objSet packRange 300.000000
 objSet packSize 0 10
 objSet stampedeVelocity 60 120
-objSet stampedeDamage 200 10926
+objSet stampedeDamage 200 1092616192
 objSet stampedeSpeedBoost 7.000000 7.000000
 objSet stampedeSpeedIncrease 6.000000 0.000000
-objSet stampedeSlowdownDistance 0 1536
+objSet stampedeSlowdownDistance 0 153676520
 objSet fullHealth 700
-objSet forceInventory0 "npc_melee"
 objSet allowInventory0 +none +weapon +building +unit +item +upgrade +melee 
 objSet allowInventory1 +none +weapon +building +unit +item +upgrade +melee 
 objSet allowInventory2 +none +weapon +building +unit +item +upgrade +melee 

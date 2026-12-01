@@ -101,7 +101,7 @@ objSet killResourceReward entropy 0
 objSet attackProbability 1.000000
 objSet level 1
 objSet totalLives 0
-objSet respawnTime 10000.000000
+objSet respawnTime 20000.000000
 objSet extraRespawnTime 10000.000000
 objSet fixedPitch -45.000000
 objSet turnRate 3.000000

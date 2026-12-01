@@ -55,7 +55,7 @@ objSet fireDelay 0
 objSet backfireTime 500
 objSet ammoMax 13
 objSet ammoStart 13
-objSet ammoGroup 3
+objSet ammoGroup 1
 objSet ammoCost 350
 objSet twangAmount 2.000000
 objSet twangTime 0.200000

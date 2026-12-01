@@ -1,15 +1,6 @@
-# Created by .ignore support plugin (hsz.mobi)
-
-# IntelliJ Idea
-.idea
-*.iml
-*.log
-
-# Savage
-/silverback.bin
-/game/game64.so
-/bin/*debug*
-
-# Python
-*.pyc
-venv
+# your own settings files hold passwords and tokens: never commit them
+/server.conf
+/*.conf
+!/server.conf.example
+__pycache__/
+/*.ini

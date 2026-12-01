@@ -1,5 +1,5 @@
 @use
-!teleport target linkobj
+!teleport target link
 !die link
 
 #@use
