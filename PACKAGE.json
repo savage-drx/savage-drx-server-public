@@ -1,7 +1,7 @@
 {
  "id": "5e5a232d8f28",
  "source_repository": "savage-drx/savage-drx-core",
- "source_commit": "ae4cd7c08c5c0a14910f55889e4c164382bc9a8f",
+ "source_commit": "cdb1f3c8e21f23b8439339201ea8d62c35a71937",
  "build_date": "2026-12-01 12:00:00",
  "bin": {
   "silverback.bin": "d6609c047ce7df80d7fc381a2e61f51e6bccbc97b1b396994da10d71c179a5d4",

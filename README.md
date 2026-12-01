@@ -102,6 +102,23 @@ switches, one per line, with a note on each. Two ways to change a rule:
 
 Do not edit the files under `/opt/savage-drx`: the installer writes them again at every install.
 
+## Server rate (Hz)
+
+The Kingdom preset runs the game at 125 Hz. For another rate, put these four lines into a file of your own (here:
+100 Hz), name that file in `EXTRA_CFG` in `server.conf`, and install again with `sudo ./install.sh --restart`:
+
+```
+set svr_gamefps 100
+set svr_realfps 100
+set svr_snapshotMaxHz 100
+set svr_snapshotMaxNetFrames 100
+```
+
+`svr_gamefps` is the simulation rate, the server's Hz. `svr_realfps` is how often the server sends updates; keep
+it the same number. The two snapshot lines cap what one player can receive, and the preset fixes them at 125, so
+they must follow. Change the rate with a restart, not during a match. Only 125 Hz (and 83 Hz before it) has been
+run on these programs; other rates are not tested.
+
 ## Only logged-in players
 
 The Kingdom preset lets guests play. To remove every player whose login is not confirmed, as the public server
