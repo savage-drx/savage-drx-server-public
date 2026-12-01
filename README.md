@@ -1,11 +1,11 @@
 # Savage DRX standard server
 
-This is the dedicated server that runs Community's Kingdom, packaged so that anyone can run it:
-the same programs, the same game data and the same rule settings, with nothing tied to one machine.
+This is the Savage DRX dedicated server, packaged so that anyone can run it, with nothing tied to one machine.
 You give it a name, a port and your own registration in one settings file. One command installs it.
 
-- New movement core, lag compensation, 125 Hz simulation, the Retro rule set and every feature switch of the
-  Kingdom servers as of 1 December 2026.
+- Two setups in one package: `MODE=standard`, the standard game of the public DRX server, and `MODE=kingdom`,
+  the Retro mod with every rule and feature of Community's Kingdom. See "Which game it plays".
+- Both run on the same programs: new movement core, lag compensation, 125 Hz simulation.
 - Any port. Any number of servers on one machine, each with its own settings file.
 - Python scripts are optional: `PYTHON=on` runs the script layer of the public DRX server (custom votes, chat
   commands, triggers); `PYTHON=off` leaves no Python in the server at all. The installer itself needs Python 3.
@@ -55,6 +55,41 @@ sudo ./install.sh --restart
 
 `--restart` is needed while the server is running. Players are disconnected for a few seconds.
 
+## Which game it plays
+
+`MODE` in `server.conf` picks the setup. Each setup has its own game data and its own rule settings.
+
+| `MODE` | game | game data | rule settings |
+|---|---|---|---|
+| `standard` | The standard game of the public DRX server. Maps whose name starts with `duel_` play duels, `ig_` maps play instagib, every other map the standard game. | `game-standard/`: the public server's game data | `presets/standard/` |
+| `kingdom` | The Retro mod on every map, with every rule and feature of Community's Kingdom as of 1 December 2026. | `game/`: the Kingdom servers' game data | `presets/kingdom/` |
+
+**What `standard` is made of.** Nothing in it was picked by hand:
+
+- the public server's own rule files (`public_default.cfg`, `public_admin.cfg`, `public_general.cfg`), read again at
+  every map load as that server does, and its map-to-mod rules (`server_maps_lookup.cfg`);
+- on top, the engine and network part of our servers (`server_base.cfg`): every setting our Retro server and our
+  duel server run with the same value and that is engine, network, movement core or infrastructure. That is where
+  125 Hz, the new movement core and lag compensation come from. No game rule and no balance value is in that file;
+- last, your own server: name, port, player limit and passwords from `server.conf`, and your `EXTRA_CFG` lines.
+
+**Where `standard` is not the public server.** The programs are this package's, so:
+
+- melee and movement run on the new movement core at 125 Hz, not on the public server's melee at 40 Hz. Its melee
+  settings (`sv_meleeTraceMethod`, `sv_meleeSolid`, `sv_meleeRangeMult`, `sv_hitCancelBlock`, `sv_blockedDrainPct`,
+  `sv_stunTimeAccuracy`, `sv_requireNoAmmoEject`, `p_combatCalcMethod`) do not exist in these programs;
+- these settings of the public server also do not exist here, so their lines in its rule files do nothing:
+  `sv_respawnTimeEnter`, `sv_respawnTimeResign`, `sv_reconnectRespawnDelay` (respawn delays), `sv_buffPoolFillRate`
+  (buff pools), `sv_allowEnemySameIP`, `sv_alertSameIp`, `svr_limitSameIp` (same address), `sv_joinTeamAuth`, and the
+  `ruleset` vote with its three rules. The object field `hitBlock` (four objects) is ignored;
+- the public server's bots are scripts (`sv_bots.py`); this package's own bot system stays off;
+- a `duel_` or `ig_` map keeps your server's name and player limit. On the public server those maps set their own.
+
+`sv_requireValidAuth` is 1 in `standard`, as on the public server: see "Only logged-in players".
+
+One line in the log of an `ig_` map is expected: `WARNING! Object Spawn point for team 1 was not created properly.`
+The instagib spawn point names a model file that is not part of the public server's game data either.
+
 ## Everyday commands
 
 Replace `main` with your server's `NAME`.
@@ -92,8 +127,9 @@ fallback (see "A fresh process after every match").
 
 ## Changing rules
 
-The rule settings are plain text files in `presets/kingdom/`. `server_combined_features.cfg` lists the feature
-switches, one per line, with a note on each. Two ways to change a rule:
+The rule settings are plain text files in `presets/<MODE>/`. For `kingdom`, `server_combined_features.cfg` lists
+the feature switches, one per line, with a note on each; for `standard`, see "Which game it plays". Two ways to
+change a rule:
 
 - **Now, without a restart:** type the line in the admin console, for example `set sv_sim2 0`. It lasts until the
   next start.
@@ -104,7 +140,7 @@ Do not edit the files under `/opt/savage-drx`: the installer writes them again a
 
 ## Server rate (Hz)
 
-The Kingdom preset runs the game at 125 Hz. For another rate, put these four lines into a file of your own (here:
+Both setups run the game at 125 Hz. For another rate, put these four lines into a file of your own (here:
 100 Hz), name that file in `EXTRA_CFG` in `server.conf`, and install again with `sudo ./install.sh --restart`:
 
 ```
@@ -121,10 +157,16 @@ run on these programs; other rates are not tested.
 
 ## Only logged-in players
 
-The Kingdom preset lets guests play. To remove every player whose login is not confirmed, as the public server
-does, put the line `set sv_requireValidAuth 1` into a file of your own, name that file in `EXTRA_CFG` in
-`server.conf`, and install again. It stays on through every update. (The public server's `sv_joinTeamAuth` does
-not exist in this Game, and is not needed with this setting.)
+`MODE=standard` removes every player whose login is not confirmed, as the public server does. `MODE=kingdom` lets
+guests play. To change either, put the line `set sv_requireValidAuth 1` (or `0`) into a file of your own, name
+that file in `EXTRA_CFG` in `server.conf`, and install again. It stays through every update. (The public server's
+`sv_joinTeamAuth` does not exist in these programs, and is not needed with this setting.)
+
+On a registered server, add a second line to that file: `set sv_authSendServerId 1`. The server then names itself
+when it asks the login service to confirm a player, and the service checks the login against your registration,
+as it does for the public server's own programs. It is off unless you set it, because it has not yet been run
+against the real login service from these programs. If players are refused after you switch it on,
+`set sv_authSendServerId 0` in the admin console takes it back at once.
 
 ## Python scripts
 
@@ -154,11 +196,11 @@ up into `python/triggers` to switch it on. There is nothing to register.
 That is why `server.conf.example` comes with `PYTHON=off`: a Kingdom server then plays exactly like the official
 ones. Set `PYTHON=on` once and it stays on through every update.
 
-**Accounts.** The scripts get a player's account number only after the login server has confirmed it. A player
-who only claims a number is a guest to them. So the accounts you put on the scripts' lists
-(`PYTHON_ADMIN_IDS`, `god_refs`, `normal_refs` in your copy of `scripts.ini.example`) cannot be faked. This is
-always so when the scripts run: there is no switch for it and nothing to set up. Whether a guest may stay on
-the server at all is a separate setting: see "Only logged-in players" above.
+**Accounts.** The scripts get a player's account number only after the login service has confirmed it. A player
+who only claims a number is a guest to them. That goes for the accounts you put on the scripts' lists too
+(`PYTHON_ADMIN_IDS`, `god_refs`, `normal_refs` in your copy of `scripts.ini.example`). It is always so when the
+scripts run: there is no switch for it. How strictly a login is confirmed, and whether a guest may stay on the
+server at all, are the two settings in "Only logged-in players" above: on a registered server set both.
 
 **What the scripts do not decide on a standard server.** The next map, map downloads, match and duel results and
 the restart after a match stay with the server's native programs, so they work the same on every server. The

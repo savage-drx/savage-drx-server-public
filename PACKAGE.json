@@ -1,11 +1,11 @@
 {
- "id": "5e5a232d8f28",
+ "id": "34c1eab154c2",
  "source_repository": "savage-drx/savage-drx-core",
- "source_commit": "cdb1f3c8e21f23b8439339201ea8d62c35a71937",
+ "source_commit": "f975de780d246cc512be208676c263eef454abf8",
  "build_date": "2026-12-01 12:00:00",
  "bin": {
   "silverback.bin": "d6609c047ce7df80d7fc381a2e61f51e6bccbc97b1b396994da10d71c179a5d4",
-  "game64.so": "24a29b685ef28ec665bf1ec2622593b40ff2e8ff2f8604182ef1a91b1964a6d2",
+  "game64.so": "801bc2acbd446610244fdc57351b6b9a0c2c7ddef07dabf7723e2020f23584b8",
   "retro-native-restart": "a44f35ae1286ed310908c70d97f9403cccd388a52bdcff82664178744010bec7",
   "retro-native-map": "19dcb1bc90ef5d33b817c3d0ca2182edb13df3669ecc7f1e3281b3cec0eb3e7e",
   "retro-native-results": "df7f88f499940794152738675f6d9d14c7bba2ce7e3f79366c93d90169e837cb",
@@ -29,8 +29,31 @@
   "presets/kingdom/server_vote_commander_policy.cfg": "36b64eeace1d625c50ef1da3b87632dbccbed5a8d8dd64830c1456ae1f1ca3fb",
   "presets/kingdom/startup.cfg": "d7714c57e1918833eb921ce7dfba6e964afff3dc685ae96e57ac8bdc53980f0f",
   "presets/kingdom/userDuel.cfg": "c12612e54e720e60c5bc62f8735a6d21648dde75f5c93b68f8cc4f2af883cee4",
-  "presets/kingdom/XR.cfg": "ee39e29d191d07a9db403ba96817408dc5f4ea0f359de8ee5da9f42afea3061e"
+  "presets/kingdom/XR.cfg": "ee39e29d191d07a9db403ba96817408dc5f4ea0f359de8ee5da9f42afea3061e",
+  "presets/standard/autoexec.cfg": "0893220de8bbee186ba8ae6ca7b7f9ff060350d9078a1d8eec2d96a656b09519",
+  "presets/standard/data": "bd016565933392c1af5d7c3f3680a115a95b243d77c70522eda6fb8752e70ca8",
+  "presets/standard/Instagib.cfg": "59e69292d6d06d71b4c0bb2b40837440d9644b25f831c5d7324da6dca52b2116",
+  "presets/standard/public_admin.cfg": "7829e365f7885ccc10e2c60116f757ed635ac7ad2d1562bfada51bd19c3b854c",
+  "presets/standard/public_default.cfg": "e42029f82b3fec61b69b9b5b2083e445eaa557b1500e28748b453aa563c95e22",
+  "presets/standard/public_general.cfg": "b283b18135874333546371f7f65df32bbfc0bc73cd0bb9a963e2f4c7bac5113a",
+  "presets/standard/server_base.cfg": "54807cb34b26d2808461ee223cd8f8ab83706533349748957c88d51b649c2d29",
+  "presets/standard/server_maps_lookup.cfg": "b8370943b4ffba6e466a5153c9017c7b71597182f8e348bfdf3073b03deb4ddf",
+  "presets/standard/startup.cfg": "23aae976d0a5c49d956b7dbb437a7b6622cdd5679440367edd26681d5ce575d9",
+  "presets/standard/TS_user.cfg": "59e69292d6d06d71b4c0bb2b40837440d9644b25f831c5d7324da6dca52b2116",
+  "presets/standard/userDuel.cfg": "59e69292d6d06d71b4c0bb2b40837440d9644b25f831c5d7324da6dca52b2116",
+  "presets/standard/XR.cfg": "110c6ecc52466a881c427d893bf0be837a94d8d51fd2decc122d2c0e6de1c1b2",
+  "presets/standard/XR_user.cfg": "59e69292d6d06d71b4c0bb2b40837440d9644b25f831c5d7324da6dca52b2116"
  },
  "game_files": 8877,
- "game_digest": "2582a659891cb6433c9e8d3b73dee343ca13fe0ad071a9b95158d4fde0243610"
+ "game_digest": "2582a659891cb6433c9e8d3b73dee343ca13fe0ad071a9b95158d4fde0243610",
+ "data": {
+  "game": {
+   "files": 8877,
+   "digest": "2582a659891cb6433c9e8d3b73dee343ca13fe0ad071a9b95158d4fde0243610"
+  },
+  "game-standard": {
+   "files": 4035,
+   "digest": "7fa4ca2eefb7083d29cb5dff0b330fc711d440929b536acff58052a8abd1e285"
+  }
+ }
 }

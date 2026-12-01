@@ -68,10 +68,25 @@ def run(*args, **kwargs):
     return subprocess.run([str(a) for a in args], check=True, **kwargs)
 
 
+def data_folder(mode, package=None):
+    """The game data a setup plays: the folder named in presets/<mode>/data, or "game"."""
+    marker = (package or PACKAGE) / 'presets' / mode / 'data'
+    name = marker.read_text().strip() if marker.is_file() else 'game'
+    if not re.fullmatch(r'[a-z][a-z0-9-]{0,31}', name):
+        raise Refused('presets/%s/data does not name a data folder.' % mode)
+    return name
+
+
+def data_folders(package=None):
+    """Every game data folder some setup of the package plays."""
+    root = (package or PACKAGE) / 'presets'
+    return sorted({'game'} | {data_folder(p.name, package) for p in root.iterdir() if (p / 'autoexec.cfg').is_file()})
+
+
 # ---------------------------------------------------------------------------------------------- the settings file
 SETTINGS = {       # key: (default, pattern, what a wrong value is told)
     'NAME': (None, r'[a-z0-9][a-z0-9-]{0,23}', 'a short name: small letters, digits and dashes, at most 24'),
-    'MODE': ('kingdom', r'[a-z0-9_-]{1,24}', 'the name of a folder in presets/'),
+    'MODE': ('standard', r'[a-z0-9_-]{1,24}', 'the name of a folder in presets/ (standard or kingdom)'),
     'PORT': (None, r'[0-9]{4,5}', 'a port number from 1024 to 65535'),
     'PUBLIC_ADDRESS': (None, r'[A-Za-z0-9.-]{1,63}', 'the IPv4 address or host name players connect to'),
     'SERVER_NAME': (None, r'[^";$#\\]{1,120}', 'the name shown in the server list (no " ; $ # \\ characters)'),
@@ -157,6 +172,9 @@ def read_settings(path):
     if not (PACKAGE / 'presets' / rows['MODE'] / 'autoexec.cfg').is_file():
         modes = sorted(p.name for p in (PACKAGE / 'presets').iterdir() if (p / 'autoexec.cfg').is_file())
         raise Refused('MODE=%s: this package has no such preset. It has: %s.' % (rows['MODE'], ', '.join(modes)))
+    folder = data_folder(rows['MODE'])
+    if not (PACKAGE / folder / 'models').is_dir() or not (PACKAGE / folder / 'script').is_dir():
+        raise Refused('MODE=%s plays the game data in %s/, and this package does not have it. Download the whole package.' % (rows['MODE'], folder))
     if rows['EXTRA_CFG'] and not Path(rows['EXTRA_CFG']).is_file():
         raise Refused('EXTRA_CFG: file not found: ' + rows['EXTRA_CFG'])
     if rows['PYTHON'] == 'on':
@@ -294,7 +312,7 @@ def install_package(prefix, info):
     if target.exists():
         shutil.rmtree(target)
     target.mkdir(parents=True, mode=0o755)
-    for name in ('bin', 'game', 'presets') + (('libs',) if (PACKAGE / 'libs').is_dir() else ()):
+    for name in ['bin', 'presets'] + [f for f in data_folders() if (PACKAGE / f).is_dir()] + (['libs'] if (PACKAGE / 'libs').is_dir() else []):
         shutil.copytree(PACKAGE / name, target / name, symlinks=False)
     shutil.copyfile(PACKAGE / 'PACKAGE.json', target / 'PACKAGE.json')
     for root, dirs, files in os.walk(target):
@@ -368,6 +386,7 @@ def build_root(root, data, base, rows, world, user, label, restart):
     """runtime/ or fallback/: its own copies of the programs, its own cfg files, links to the shared game data."""
     # an older build kept as the fallback pair may have no Python add-on: it then runs without the scripts
     python = rows['PYTHON'] == 'on' and (data / 'bin' / 'drx-python.so').is_file() and (data / 'libs').is_dir()
+    game_data = data / data_folder(rows['MODE'], data)      # the game data this setup plays
     if root.exists():
         shutil.rmtree(root)
     (root / 'game').mkdir(parents=True, mode=0o755)
@@ -378,7 +397,7 @@ def build_root(root, data, base, rows, world, user, label, restart):
         (root / rel).chmod(0o555)
     preset = data / 'presets' / rows['MODE']
     for p in sorted(preset.iterdir()):
-        if p.is_file():
+        if p.is_file() and p.name != 'data':        # "data" only names the setup's data folder
             shutil.copyfile(p, root / 'game' / p.name)
             (root / 'game' / p.name).chmod(0o644)
     startup = root / 'game' / 'startup.cfg'
@@ -405,13 +424,13 @@ def build_root(root, data, base, rows, world, user, label, restart):
         (root / 'game' / 'config').mkdir(mode=0o755)
         for name in PYTHON_LISTS:
             (root / 'game' / 'config' / name).symlink_to(base / 'access' / name)
-        for p in sorted((data / 'game' / 'config').iterdir()):
+        for p in (sorted((game_data / 'config').iterdir()) if (game_data / 'config').is_dir() else []):
             if p.name not in PYTHON_LISTS:
                 (root / 'game' / 'config' / p.name).symlink_to(p)
     (root / 'game' / 'world').symlink_to(world)
     (root / 'game' / 'logs').symlink_to(base / 'home' / 'logs')
     (root / 'logs').symlink_to(base / 'home' / 'logs')
-    for p in sorted((data / 'game').iterdir()):
+    for p in sorted(game_data.iterdir()):
         if not (root / 'game' / p.name).exists() and not (root / 'game' / p.name).is_symlink():
             (root / 'game' / p.name).symlink_to(p)
     if restart:

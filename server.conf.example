@@ -35,8 +35,11 @@ SERVER_TOKEN=
 LISTED=
 
 # ---------------------------------------------------------------- game
-# Which rule set. "kingdom" = the Retro RTS rules and features of Community's Kingdom.
-MODE=kingdom
+# Which game the server plays (README.md, "Which game it plays").
+#   standard = the standard game of the public DRX server; duel_ maps play duels, ig_ maps instagib.
+#   kingdom  = the Retro mod on every map, with every rule and feature of Community's Kingdom.
+# Both run on the same programs: 125 Hz, new movement core, lag compensation.
+MODE=standard
 
 # The map the server starts on (a file name from the maps folder, without .s2z).
 START_MAP=eden2
@@ -99,8 +102,8 @@ NET_CPU=
 
 # ---------------------------------------------------------------- advanced (optional)
 # A file with your own "set name value" lines. It is read last, at start and at every map load.
-# Example: a file with the one line   set sv_requireValidAuth 1   removes every player whose login is not
-# confirmed, as the public server does (README.md, "Only logged-in players").
+# Example: a file with the one line   set sv_requireValidAuth 0   lets players without a login stay on a
+# standard server (README.md, "Only logged-in players"; "Server rate (Hz)" has another example).
 EXTRA_CFG=
 # Only for a server bound to one address with net_forceIP: the address the restart program asks "are you up?".
 READY_ADDRESS=
